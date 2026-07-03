@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "xMZp5lZmEfvclvxNvvC2Y"
+uri = "file://artifacts/novaflow-ai/public/logo.png"
+type = "image"
+title = "NovaFlow AI modern geometric logo"
+
+[[generated]]
+id = "1lCTGSAO1qtGp1bz_lD9o"
+uri = "file://artifacts/novaflow-ai/public/hero.png"
+type = "image"
+title = "Abstract AI data flow hero background"
